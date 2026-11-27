@@ -87,7 +87,8 @@ I'm a computer science undergraduate specialising in AI &amp; ML, focused on clo
 
 - **Student Researcher**, Cyber-Physical Systems Research Group, SRM IST (May 2024 – present): hardware–software integration and sensor-driven prototypes
 - **Research &amp; Innovation Lead**, IEEE Student Branch, SRM IST Trichy (Oct 2026 – present)
-- **Secretary &amp; Treasurer**, SRMIST ACM Student Chapter (2025–26) · **Core Team**, E-Cell SRM IST Trichy (2025–26)
+- **SRMIST ACM Student Chapter**: Treasurer (2024–25), then Secretary (2025–26), serving as Chairperson and later Acting Chairperson for a short period in between
+- **Core Team**, E-Cell SRM IST Trichy (2025–26)
 - **Generative AI Intern**, Prodigy InfoTech (2024–25) · **AIML Intern**, Google for Developers (2025)
 
 ### Certifications
