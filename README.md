@@ -70,7 +70,7 @@ I'm a computer science undergraduate specialising in AI &amp; ML, focused on clo
 | Project | What it does | Stack |
 | --- | --- | --- |
 | **SHAKS** *(in development)* | Open-source desktop app: IEEE LaTeX renderer, verifiers that block invented numbers and unverified citations, hardware tiering for a local AI model; CI on Linux, macOS and Windows | Java 21, JavaFX, Gradle, Tectonic, GitHub Actions |
-| **Java Concurrent Task Management System** | Concurrent task scheduling and execution tracking with thread synchronisation and safe shared-resource management | Java, multithreading, Collections |
+| **Task Orchestration &amp; Fault Recovery Simulator** | An orchestrator assigns tasks to worker nodes running as Java threads, detects simulated node failures and retries the task on the next node until it completes | Java, multithreading, OOP |
 | **SimDNA** *(IEEE Xplore)* | Software simulation framework for DNA computing and molecular logic; models DNA-inspired logic for the Hamiltonian Path problem | Simulation |
 | **Smart Fuel Real-Time Monitoring** *(patent)* | Real-time measurement of fuel level and quality with multi-sensor acquisition and anomaly detection | Sensors, IoT |
 | **Adaptive Boarding Control for Railway Coaches** | QR/RFID authentication, load sensing and predictive throughput monitoring to regulate occupancy and door dwell time with fail-safe interlocks | Sensor fusion |
