@@ -1,188 +1,102 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I%27m+Vaishak+%F0%9F%91%8B;Robotics+%26+Biotech+Researcher;Embedded+Systems+%7C+CPS+%7C+AI%2FML;Hardware+That+Thinks+%F0%9F%A4%96" alt="Typing SVG" />
-  </a>
-</div>
+<h1 align="center">K R Vaishak</h1>
 
-<br/>
+<p align="center">
+  <b>Cloud Computing &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; Software &amp; Systems Engineering</b><br/>
+  B.Tech CSE (AI &amp; ML), SRM Institute of Science and Technology, Tiruchirappalli &nbsp;·&nbsp; CGPA 9.12
+</p>
 
----
-
-## 👨‍💻 About Me
-
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-🎓 &nbsp;B.Tech CSE (AI/ML) @ **SRMIST** | CGPA: **9.0**  
-📍 &nbsp;Trichy, Tamil Nadu, India  
-🔬 &nbsp;Student Researcher — Cyber-Physical Systems  
-🚁 &nbsp;Licensed Remote Pilot (RPAS – Rotorcraft)  
-🧠 &nbsp;Currently exploring **Biomedical Signal Processing** & **Sensor Fusion**  
-⚡ &nbsp;Fun fact: I hold a published **patent** on a real-time fuel monitoring system!  
-💬 &nbsp;Motto: *"Build hardware that solves real problems."*
-
-<br clear="right"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vaishak-kr"><img src="https://img.shields.io/badge/LinkedIn-vaishak--kr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vaishakkr2006@gmail.com"><img src="https://img.shields.io/badge/Email-vaishakkr2006%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Red%20Hat-Certified%20Specialist%20in%20Containers-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="Red Hat Certified Specialist in Containers"/>
+  <img src="https://img.shields.io/badge/IEEE%20Xplore-Published-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore publication"/>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### About
 
-**Languages**
+I'm a computer science undergraduate specialising in AI &amp; ML, focused on cloud computing, DevOps and software engineering. I build working systems end to end, from concurrent Java applications and containerised services to sensor-driven hardware, and I have an IEEE Xplore publication and a published Indian patent.
 
+- 🔭 **Building:** SHAKS, an open-source Java desktop app that turns students' project material into verified, IEEE-format research papers with a locally run AI model (in development)
+- ☁️ **Preparing for:** AWS Certified Solutions Architect – Associate (SAA-C03)
+- 🔬 **Research:** Student Researcher, Cyber-Physical Systems Research Group, SRM IST
+
+---
+
+### Publication &amp; patent
+
+| | |
+| --- | --- |
+| 📄 **IEEE Xplore** | **SimDNA: A Software-Based Simulation Framework for DNA Computing and Molecular Logic Systems**, IEEE ICIMRBE 2026. [DOI: 10.1109/ICIMRBE70745.2026.11710003](https://doi.org/10.1109/ICIMRBE70745.2026.11710003) |
+| 🏷️ **Patent** | **Smart Fuel Real-Time Monitoring System**, published Indian Patent Application No. 202541039730 A |
+
+---
+
+### Tech stack
+
+**Languages** &nbsp;
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Embedded & Hardware**
+**Cloud &amp; DevOps** &nbsp;
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Red Hat](https://img.shields.io/badge/Red%20Hat%20Containers-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
+**Databases** &nbsp;
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20Databases-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+**Embedded &amp; tools** &nbsp;
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Sensor Integration](https://img.shields.io/badge/Sensor%20Integration-38BDAE?style=flat-square&logo=arduino&logoColor=white)
-
-**Frameworks & Tools**
-
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
-**Cloud & DevOps**
-
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Compute Engine](https://img.shields.io/badge/Compute%20Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Red Hat](https://img.shields.io/badge/Red%20Hat%20Containers-EE0000?style=flat-square&logo=redhat&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Fundamentals:** data structures &amp; algorithms · object-oriented programming · DBMS · multithreading &amp; concurrency
 
 ---
 
-## 📈 Activity Graph
+### Selected projects
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vaishakkr&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
----
-
-## 💼 Work Experience
-
-<details>
-<summary>🔬 <strong>Student Researcher — Cyber Physical Systems</strong> &nbsp;|&nbsp; CPS Research Group &nbsp;|&nbsp; May 2024 – Present &nbsp;|&nbsp; SRMIST</summary>
-
-<br/>
-
-> `Embedded Systems` `Hardware-Software Integration` `Sensor Design` `CPS Architecture`
-
-- Conducting research on cyber-physical systems focusing on hardware–software co-design
-- Developed sensor-driven prototypes with real-world applicability and validated performance through controlled testing
-- Contributed to embedded architecture design for safety-critical physical systems
-
-</details>
-
-<details>
-<summary>⚙️ <strong>Product Development Coordinator</strong> &nbsp;|&nbsp; IIC (Institution's Innovation Council) &nbsp;|&nbsp; Mar 2025 – Present &nbsp;|&nbsp; SRMIST</summary>
-
-<br/>
-
-> `Prototyping` `Interdisciplinary Team Management` `AI-Driven Innovation` `Product Strategy`
-
-- Coordinating end-to-end prototyping workflows for innovation projects across disciplines
-- Leading interdisciplinary teams and driving AI-integrated product development pipelines
-- Bridging research concepts and practical product readiness under IIC initiatives
-
-</details>
-
-<details>
-<summary>📋 <strong>Secretary</strong> &nbsp;|&nbsp; SRMIST ACM Student Chapter &nbsp;|&nbsp; Jan 2025 – Mar 2025 &nbsp;|&nbsp; SRMIST</summary>
-
-<br/>
-
-> `Event Management` `Chapter Operations` `Communication` `Community Building`
-
-- Coordinated chapter operations, event logistics, and internal communications
-- Facilitated smooth execution of technical events and inter-chapter collaborations
-- Maintained documentation, schedules, and member engagement records
-
-</details>
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **SHAKS** *(in development)* | Open-source desktop app: IEEE LaTeX renderer, verifiers that block invented numbers and unverified citations, hardware tiering for a local AI model; CI on Linux, macOS and Windows | Java 21, JavaFX, Gradle, Tectonic, GitHub Actions |
+| **Java Concurrent Task Management System** | Concurrent task scheduling and execution tracking with thread synchronisation and safe shared-resource management | Java, multithreading, Collections |
+| **SimDNA** *(IEEE Xplore)* | Software simulation framework for DNA computing and molecular logic; models DNA-inspired logic for the Hamiltonian Path problem | Simulation |
+| **Smart Fuel Real-Time Monitoring** *(patent)* | Real-time measurement of fuel level and quality with multi-sensor acquisition and anomaly detection | Sensors, IoT |
+| **Adaptive Boarding Control for Railway Coaches** | QR/RFID authentication, load sensing and predictive throughput monitoring to regulate occupancy and door dwell time with fail-safe interlocks | Sensor fusion |
+| **VEGA Cardiovascular Signal Analysis** | Real-time ECG and PPG acquisition with Pulse Transit Time computation, validated on VEGA Aries V2 | VEGA Aries V2, embedded |
+| **DEXTRA** | Switch-controlled wearable wrist–hand orthosis with sensor-driven actuation | Embedded, prototyping |
+| [**PDF Outline Extractor**](https://github.com/Vaishakkr/Adobe_1A) | Extracts the title and H1–H3 outline of a PDF as JSON; runs offline in a CPU-only Docker container | Python, PyMuPDF, Docker |
 
 ---
 
-## 🚀 Featured Projects
+### Experience &amp; leadership
 
-<div align="center">
+- **Student Researcher**, Cyber-Physical Systems Research Group, SRM IST (May 2024 – present): hardware–software integration and sensor-driven prototypes
+- **Research &amp; Innovation Lead**, IEEE Student Branch, SRM IST Trichy (Oct 2026 – present)
+- **Secretary &amp; Treasurer**, SRMIST ACM Student Chapter (2025–26) · **Core Team**, E-Cell SRM IST Trichy (2025–26)
+- **Generative AI Intern**, Prodigy InfoTech (2024–25) · **AIML Intern**, Google for Developers (2025)
 
-| Project | Stack | Highlights |
-|---|---|---|
-| 🦾 **DEXTRA: Switch-Controlled Wrist–Hand Orthosis** | `Embedded Systems` `Control Logic` `Sensor Integration` | Wearable assistive orthosis for upper-limb support; switch-based actuation with hardware-validated performance testing |
-| 💓 **VEGA-Based Cardiovascular Signal Analysis System** | `ESP32` `ECG/PPG Sensors` `OLED` `VEGA Aries V2` | Biomedical prototype computing Pulse Transit Time (PTT) in real-time; validated on VEGA RISC-V platform with live OLED visualization |
-| 🚂 **Distributed Sensor-Fused Adaptive Boarding Control System** | `QR/RFID` `Load Sensing` `Sensor Fusion` `Fail-Safe Logic` | Smart railway boarding architecture with predictive passenger throughput, adaptive door dwell timing, and anomaly-detecting safety interlocks |
+### Certifications
 
-</div>
+- Red Hat Certified Specialist in Containers (ID: 260-037-577)
+- Google Cloud Fundamentals: Core Infrastructure · Google Cloud Essentials
+- AWS Certified Solutions Architect – Associate (SAA-C03), in progress
 
----
+### Achievements
 
-## 📄 Publication
+- 🥇 1st Prize, Genesis Paper Presentation (April 2026), SRM Medical College Hospital and Research Centre, Trichy
+- 🥈 2nd Prize, C-DAC Vegathon CarbonX 2026
+- 🚁 Remote Pilot Certification, RPAS (Rotorcraft)
 
-**Smart Fuel Real-Time Monitoring System** — Patent No: `202541039730`
-
-> Designed a real-time fuel monitoring system integrating multiple sensors for continuous data acquisition, quality parameter measurement, and anomaly detection. Filed and published with complete system architecture documentation.
-
----
-
-## 🏅 Achievements
-
-<div align="center">
-
-| 🎖️ | Achievement | Details |
-|---|---|---|
-| 🥈 | **C-DAC Vegathon CarbonX 2026** | 2nd Prize Winner |
-| 🥇 | **Genesis Paper Presentation 2026** | 1st Prize — Trichy SRM Medical College & Research Centre |
-| 🚁 | **Remote Pilot Certification** | RPAS – Rotorcraft (UAV Licensed Pilot) |
-| ☁️ | **Red Hat Certified Specialist in Containers** | Certification ID: 260-037-577 |
-| 📐 | **MATLAB National Level Certification** | National-level proficiency certification |
-| ☁️ | **Google Cloud Essentials** | Completed GCP Essentials & Core Infrastructure |
-
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-| Degree | Institution | Duration | Score |
-|---|---|---|---|
-| 🎓 B.Tech — CSE (AI/ML Specialization) | SRM Institute of Science and Technology | Aug 2024 – Present | CGPA: **9.0** |
-
-</div>
-
----
-
-## 🧠 Currently Learning
-
-> 🤖 **Cyber-Physical Systems** → Hardware-Software Co-design, CPS Architectures  
-> 💓 **Biomedical Engineering** → ECG/PPG Signal Processing, PTT Analysis  
-> 🛰️ **Sensor Fusion** → Multi-sensor Decision Logic, Adaptive Control  
-> ⚡ **RISC-V / VEGA Platform** → Embedded AI on Open-ISA Hardware  
-> ☁️ **Cloud & DevOps** → GCP Advanced Services, Containerization  
-
----
-
-## 🌐 Languages
-
-`Tamil` &nbsp;•&nbsp; `Malayalam` &nbsp;•&nbsp; `English` &nbsp;•&nbsp; `Hindi` &nbsp;•&nbsp; `Sanskrit`
-
----
-
-<div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Vaishakkr&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/Vaishakkr)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishak-kr/)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vaishakkr2006@gmail.com)
-
-*"Build hardware that solves real problems."*
-
-</div>
+<p align="center"><sub>Languages: English · Tamil · Malayalam · Hindi · Sanskrit</sub></p>
