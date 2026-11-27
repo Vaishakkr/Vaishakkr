@@ -76,7 +76,6 @@ I'm a computer science undergraduate specialising in AI &amp; ML, focused on clo
 | **Adaptive Boarding Control for Railway Coaches** | QR/RFID authentication, load sensing and predictive throughput monitoring to regulate occupancy and door dwell time with fail-safe interlocks | Sensor fusion |
 | **VEGA Cardiovascular Signal Analysis** | Real-time ECG and PPG acquisition with Pulse Transit Time computation, validated on VEGA Aries V2 | VEGA Aries V2, embedded |
 | **DEXTRA** | Switch-controlled wearable wrist–hand orthosis with sensor-driven actuation | Embedded, prototyping |
-| [**PDF Outline Extractor**](https://github.com/Vaishakkr/Adobe_1A) | Extracts the title and H1–H3 outline of a PDF as JSON; runs offline in a CPU-only Docker container | Python, PyMuPDF, Docker |
 
 ---
 
