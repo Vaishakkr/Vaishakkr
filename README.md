@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <a href="./K_R_Vaishak_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View%20PDF-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="View my resume"/></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/vaishak-kr"><img src="https://img.shields.io/badge/LinkedIn-vaishak--kr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:vaishakkr2006@gmail.com"><img src="https://img.shields.io/badge/Email-vaishakkr2006%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Red%20Hat-Certified%20Specialist%20in%20Containers-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="Red Hat Certified Specialist in Containers"/>
