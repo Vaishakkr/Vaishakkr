@@ -22,7 +22,6 @@
 
 I'm a computer science undergraduate specialising in AI &amp; ML, focused on cloud computing, DevOps and software engineering. I build working systems end to end, from concurrent Java applications and containerised services to sensor-driven hardware, and I have an IEEE Xplore publication and a published Indian patent.
 
-- 🔭 **Building:** SHAKS, an open-source Java desktop app that turns students' project material into verified, IEEE-format research papers with a locally run AI model (in development)
 - ☁️ **Preparing for:** AWS Certified Solutions Architect – Associate (SAA-C03)
 - 🔬 **Research:** Student Researcher, Cyber-Physical Systems Research Group, SRM IST
 
@@ -73,7 +72,6 @@ I'm a computer science undergraduate specialising in AI &amp; ML, focused on clo
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **SHAKS** *(in development)* | Open-source desktop app: IEEE LaTeX renderer, verifiers that block invented numbers and unverified citations, hardware tiering for a local AI model; CI on Linux, macOS and Windows | Java 21, JavaFX, Gradle, Tectonic, GitHub Actions |
 | **[Task Orchestration &amp; Fault Recovery Simulator](https://github.com/Vaishakkr/Task-Orchestration-Fault-Recovery-Simulator)** | Orchestrator that runs tasks on worker-node threads, detects crashed and hung nodes with timeouts and fails over to the next node; parallel batches, seeded repeatable runs, per-node health report, tested in CI | Java 21, concurrency, JUnit, GitHub Actions |
 | **SimDNA** *(IEEE Xplore)* | Software simulation framework for DNA computing and molecular logic; models DNA-inspired logic for the Hamiltonian Path problem | Simulation |
 | **Smart Fuel Real-Time Monitoring** *(patent)* | Real-time measurement of fuel level and quality with multi-sensor acquisition and anomaly detection | Sensors, IoT |
